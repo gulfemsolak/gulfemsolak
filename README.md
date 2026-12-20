@@ -2,7 +2,7 @@
 
 ### AI Engineer · LLM Agents · Computer Vision · Speech AI
 
-🎓 Computer Engineering student at **Manisa Celal Bayar University**<br/>
+🎓 Senior Computer Engineering student at **Manisa Celal Bayar University**<br/>
 🤖 Working professionally as an **AI Automation & Full-Stack Engineer**<br/>
 🧠 I build end-to-end AI systems: from training and evaluating models to the databases, APIs and interfaces around them<br/>
 🔒 Big fan of privacy-first, locally running AI and measurable results<br/>
