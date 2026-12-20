@@ -1,6 +1,6 @@
 ## Hi! I'm Gülfem ✨
 
-🎓 Computer Engineering student at **Manisa Celal Bayar University**<br/>
+🎓 Senior Computer Engineering student at **Manisa Celal Bayar University**<br/>
 🤖 **AI Automation & Full-Stack Engineer**: building AI agents, RAG pipelines and data-driven systems<br/>
 🧠 Passionate about turning LLMs into reliable, production-ready tools<br/>
 🌺 Blending clean engineering with good design
